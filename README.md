@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Bhaumi! 👋
 
-<!--
-**bhaumikaliraman/bhaumikaliraman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Finance and AI student at Penn State.
 
-Here are some ideas to get you started:
+💻 Aspiring AI Engineer interested in Machine Learning,
+Artificial Intelligence, and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently learning:
+- Python
+- Data Structures and Algorithms
+- Git and GitHub
+- Data Analysis
+- Machine Learning
+
+📊 Interested in combining Finance and AI to solve
+real-world business problems.
+
+🎯 My goal: Become an AI Engineer and build
+impactful technology.
+
+📌 Currently building my first Python project!
